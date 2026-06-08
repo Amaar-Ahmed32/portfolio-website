@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Amaar Ahmed | Project Ingestion Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+    <div class="glow-bg glow-1"></div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">AMAAR<span class="text-gradient">.DEV</span></a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="hire-me.html" class="nav-link">Why Hire Me</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="contact.html" class="btn btn-sm btn-outline">Hire Me</a>
+            </nav>
+            <button class="hamburger" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="section contact-main">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">Initialization</span>
+                <h1 class="section-title">Let's Build Something Together</h1>
+                <p class="section-desc mx-auto">Drop your project requirements into the intake matrix below to schedule a call.</p>
+            </div>
+            <div class="grid grid-2-col gap-lg">
+                <div class="contact-info-panel flex-column gap-md">
+                    <div class="glass-card dynamic-status-card">
+                        <div class="pulse-indicator"></div>
+                        <div>
+                            <h3>Operation Status</h3>
+                            <p class="text-accent">Available for select projects</p>
+                        </div>
+                    </div>
+                    <div class="glass-card contact-detail-card">
+                        <div class="detail-row"><i class="fas fa-envelope text-accent"></i> <span>amaar.ahmed@example.com</span></div>
+                        <div class="detail-row"><i class="fab fa-linkedin text-accent"></i> <span>linkedin.com/in/amaarahmed</span></div>
+                        <div class="detail-row"><i class="fab fa-github text-accent"></i> <span>github.com/amaarahmed</span></div>
+                        <div class="detail-row"><i class="fas fa-map-marker-alt text-accent"></i> <span>Sindh, Pakistan</span></div>
+                    </div>
+                    <div class="glass-card map-mock-container">
+                        <div class="map-grid-pattern"></div>
+                        <span class="map-label"><i class="fas fa-satellite-dish"></i> Remote Operational Node Active</span>
+                    </div>
+                </div>
+                <div class="glass-card contact-form-wrapper">
+                    <form id="portfolioContactForm" class="tech-form" novalidate>
+                        <div class="form-group">
+                            <label for="usr_name">Name or Organization</label>
+                            <input type="text" id="usr_name" required placeholder="e.g., Amaar Ahmed">
+                            <span class="err-msg">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="usr_email">Email</label>
+                            <input type="email" id="usr_email" required placeholder="name@company.com">
+                            <span class="err-msg">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="usr_subject">Subject</label>
+                            <input type="text" id="usr_subject" required placeholder="e.g., Custom WooCommerce Engineering">
+                            <span class="err-msg">Please provide a subject</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="usr_msg">Consice Requirements</label>
+                            <textarea id="usr_msg" rows="6" required placeholder="Describe your performance targets, timelines, and scope specifics..."></textarea>
+                            <span class="err-msg">Please type your project requirements</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full">Submit <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div id="formSuccessAlert" class="success-alert-hidden">
+                        <i class="fas fa-check-circle"></i> Project requirements received. Initial response will compile within 12 hours.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section faq-section bg-alt">
+        <div class="container max-w-md">
+            <div class="section-header text-center">
+                <h2>Frequently Asked Inquiries</h2>
+            </div>
+            <div class="faq-accordion-wrapper flex-column gap-sm">
+                <div class="glass-card faq-node">
+                    <div class="faq-trigger"><h3>Do you integrate with pre-built premium themes?</h3><i class="fas fa-plus"></i></div>
+                    <div class="faq-panel"><p>Yes. However, I optimize the code behind the scenes by eliminating unneeded styles and scripts to keep the setup running as efficiently as possible.</p></div>
+                </div>
+                <div class="glass-card faq-node">
+                    <div class="faq-trigger"><h3>What is your typical project delivery window?</h3><i class="fas fa-plus"></i></div>
+                    <div class="faq-panel"><p>Standard landing pages deploy within 5–7 days. Complete custom WordPress systems with e-commerce integration typically range from 2–4 weeks, depending on the requirements.</p></div>
+                </div>
+                <div class="glass-card faq-node">
+                    <div class="faq-trigger"><h3>How do you approach ongoing post-launch maintenance?</h3><i class="fas fa-plus"></i></div>
+                    <div class="faq-panel"><p>I offer structured monthly maintenance options that cover automated off-site code backups, system patching, and continuous security scanning.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container copyright text-center">
+            <p>&copy; 2026 Amaar Ahmed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
